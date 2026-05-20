@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+credentials/
+data/input/*
+data/work/*
+!data/input/.gitkeep
+!data/work/.gitkeep
